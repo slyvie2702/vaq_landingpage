@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vaq-landingpage.web.app/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/products</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/products" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/products" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/process</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/process" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/process" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/customers</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/customers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/customers" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/contact</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/contact" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/en/products</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/products" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/products" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/en/process</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/process" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/process" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/en/customers</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/customers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/customers" />
+  </url>
+  <url>
+    <loc>https://vaq-landingpage.web.app/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vaq-landingpage.web.app/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaq-landingpage.web.app/en/contact" />
+  </url>
+</urlset>
