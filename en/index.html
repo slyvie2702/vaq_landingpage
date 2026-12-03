@@ -1,178 +1,516 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>In Ấn Sơn Thủy - Giải Pháp Thiết Kế & In Ấn Sáng Tạo</title>
-    <meta name="description" content="Khám phá dịch vụ in ấn cao cấp tại Sơn Thủy Printing (Sáng Tạo Design). Từ danh thiếp đến tờ rơi, catalogue chất lượng cao.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Son Thuy Printing — Commercial Offset &amp; Digital Printing in Ho Chi Minh City</title>
+  <meta name="description" content="Son Thuy Printing in District 10, Ho Chi Minh City delivers color-accurate business cards, catalogues, flyers, packaging, stickers, and menus with 30-minute quotes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/assets/opt/hero-studio-1440.webp">
+  <link rel="stylesheet" href="/src/style.css">
+  <!-- @head-seo -->
 </head>
 <body>
-    <div id="app-header"></div>
-    
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-carousel">
-                <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.4)), url('/assets/printed_hero_1777191125178.png');"></div>
-                <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.4)), url('/assets/printed_leaflets_1777191141641.png');"></div>
-                <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.4)), url('/assets/printed_bizcards_1777191158775.png');"></div>
-                <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.4)), url('/assets/printed_posters_1777191192339.png');"></div>
+  <!-- @header -->
+
+  <main id="main-content">
+    <!-- Hero Carousel -->
+    <section class="hero" aria-roledescription="carousel" aria-label="Featured print showcase">
+      <div class="hero-carousel">
+        <div class="carousel-slide active" aria-hidden="false">
+          <picture>
+            <source type="image/avif" srcset="/assets/opt/hero-studio-768.avif 768w, /assets/opt/hero-studio-1440.avif 1440w" sizes="100vw">
+            <source type="image/webp" srcset="/assets/opt/hero-studio-768.webp 768w, /assets/opt/hero-studio-1440.webp 1440w" sizes="100vw">
+            <img src="/assets/opt/hero-studio-1440.webp" alt="Luxury offset and digital print collateral at Son Thuy Printing" width="1440" height="804" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+        <div class="carousel-slide" aria-hidden="true">
+          <picture>
+            <source type="image/avif" srcset="/assets/opt/hero-bizcards-768.avif 768w, /assets/opt/hero-bizcards-1440.avif 1440w" sizes="100vw">
+            <source type="image/webp" srcset="/assets/opt/hero-bizcards-768.webp 768w, /assets/opt/hero-bizcards-1440.webp 1440w" sizes="100vw">
+            <img src="/assets/opt/hero-bizcards-1440.webp" alt="Crisp business cards and brand stationery" width="1440" height="810" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="carousel-slide" aria-hidden="true">
+          <picture>
+            <source type="image/avif" srcset="/assets/opt/hero-posters-768.avif 768w, /assets/opt/hero-posters-1440.avif 1440w" sizes="100vw">
+            <source type="image/webp" srcset="/assets/opt/hero-posters-768.webp 768w, /assets/opt/hero-posters-1440.webp 1440w" sizes="100vw">
+            <img src="/assets/opt/hero-posters-1440.webp" alt="Large-format posters and event collateral" width="1440" height="810" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-kicker">District 10, Ho Chi Minh City</p>
+          <h1 class="hero-title">Color-Accurate Print.<br>Delivered On Time.</h1>
+          <p class="hero-subtitle">From foil-stamped business cards and bound catalogues to custom packaging and restaurant menus — free file preflight, press proofs, and direct HCMC delivery.</p>
+          <div class="hero-actions">
+            <a href="#quick-quote" class="btn-primary">Get a 30-Min Quote</a>
+            <a href="tel:+84903705339" class="btn-secondary-light">Call 0903 705 339</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button type="button" class="carousel-btn prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="carousel-btn next" aria-label="Next slide">&#10095;</button>
+      </div>
+
+      <div class="carousel-bottom-bar">
+        <div class="carousel-indicators" role="group" aria-label="Slide selector">
+          <button type="button" class="dot active" aria-label="Slide 1" aria-pressed="true"></button>
+          <button type="button" class="dot" aria-label="Slide 2" aria-pressed="false"></button>
+          <button type="button" class="dot" aria-label="Slide 3" aria-pressed="false"></button>
+        </div>
+        <button type="button" class="carousel-pause" aria-pressed="false">Pause</button>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Service commitments">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             </div>
-            <div class="hero-content">
-                <h1 class="hero-title">High Quality Printing<br>Fast & Professional</h1>
-                <p class="hero-subtitle">We provide optimal printing solutions for individuals and businesses with modern technology, fast turnaround times, and competitive prices.</p>
-                <a href="/en/products.html" class="btn-primary">Get a Quote Now</a>
+            <div>
+              <div class="trust-num">30 Minutes</div>
+              <div class="trust-label">Detailed quote &amp; paper consultation</div>
             </div>
-            <div class="carousel-controls">
-                <button class="carousel-btn prev" aria-label="Previous slide">&#10094;</button>
-                <button class="carousel-btn next" aria-label="Next slide">&#10095;</button>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
             </div>
-            <div class="carousel-indicators">
-                <span class="dot active" data-index="0"></span>
-                <span class="dot" data-index="1"></span>
-                <span class="dot" data-index="2"></span>
-                <span class="dot" data-index="3"></span>
+            <div>
+              <div class="trust-num">Offset &amp; Digital</div>
+              <div class="trust-label">CMYK color control &amp; clean finishing</div>
             </div>
-        </section>
-
-
-        <!-- Product Grid Section -->
-        <section id="shop" class="section-padding">
-            <h2 class="section-title">Featured Products</h2>
-            <div class="product-grid">
-
-                <!-- Card 1 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_leaflets_1777191141641.png" alt="Leaflets & Flyers" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Leaflets & Flyers</h3>
-                        <p class="product-desc">Direct, impactful, and cost-effective advertising solutions.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 2 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_bizcards_1777191158775.png" alt="Business Cards" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Business Cards</h3>
-                        <p class="product-desc">High-quality printing, professional design, fast delivery.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 3 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_posters_1777191192339.png" alt="Posters" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Posters</h3>
-                        <p class="product-desc">Sharp large format, clear messages, catching every eye.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 4 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_stickers_1777191174465.png" alt="Stickers & Labels" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Stickers & Labels</h3>
-                        <p class="product-desc">Diverse materials, high adhesion, custom die-cut designs.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 5 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_leaflets_1777191141641.png" alt="Catalogues" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Catalogues</h3>
-                        <p class="product-desc">Showcase products and services professionally, elegantly bound.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 6 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_bizcards_1777191158775.png" alt="Loyalty Cards" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Loyalty Cards</h3>
-                        <p class="product-desc">Retain loyal customers effectively with crisp printed cards.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 7 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_posters_1777191192339.png" alt="Standees" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Standees</h3>
-                        <p class="product-desc">Event displays, lightweight, easy to assemble and move.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 8 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_stickers_1777191174465.png" alt="Warranty Stamps" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Warranty Stamps</h3>
-                        <p class="product-desc">Anti-counterfeit destructible stamps, protecting your brand reputation.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 9 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_leaflets_1777191141641.png" alt="Restaurant Menus" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Restaurant Menus</h3>
-                        <p class="product-desc">Diverse designs, plastic lamination or film for water resistance.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
-                <!-- Card 10 -->
-                <a href="/en/products.html" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_bizcards_1777191158775.png" alt="Vouchers" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Discount Vouchers</h3>
-                        <p class="product-desc">Stimulate sales with strikingly printed gift cards and vouchers.</p>
-                        <span class="shop-link">Order Now &gt;</span>
-                    </div>
-                </a>
-
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
             </div>
-            
-            <div class="view-all-container">
-                <a href="/en/products.html" class="btn-pink">View All Products</a>
+            <div>
+              <div class="trust-num">Free Preflight</div>
+              <div class="trust-label">Layout check &amp; proof approval</div>
             </div>
-        </section>
-    </main>
-    
-    <div id="app-footer"></div>
-    <script type="module" src="/src/main.js" defer></script>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="trust-num">HCMC Delivery</div>
+              <div class="trust-label">Door-to-door courier &amp; VAT invoicing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="section-padding">
+      <div class="section-header">
+        <p class="section-kicker">Core Catalog</p>
+        <h2 class="section-title">Featured Print Products</h2>
+        <p class="section-lead">Flexible runs from small-batch fast digital prints to full-scale commercial offset production.</p>
+      </div>
+
+      <div class="category-bar" aria-label="Product categories">
+        <a href="/en/products.html#office" class="category-chip">Office Stationery</a>
+        <a href="/en/products.html#marketing" class="category-chip">Marketing Collateral</a>
+        <a href="/en/products.html#packaging" class="category-chip">Packaging &amp; Labels</a>
+        <a href="/en/products.html#hospitality" class="category-chip">Hospitality &amp; Custom</a>
+      </div>
+
+      <div class="product-grid">
+        <a href="/en/products.html#namecard" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-bizcards-480.avif 480w, /assets/opt/prod-bizcards-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-bizcards-480.webp 480w, /assets/opt/prod-bizcards-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-bizcards-480.webp" alt="Business Cards" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Office</span>
+            <h3 class="product-title">Business Cards</h3>
+            <p class="product-desc">300gsm Couche or textured fine paper with matte lamination, foil stamping, or rounded corners.</p>
+            <div class="product-meta">From 5 boxes • 1–2 days</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#catalogue" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-catalogue-480.avif 480w, /assets/opt/prod-catalogue-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-catalogue-480.webp 480w, /assets/opt/prod-catalogue-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-catalogue-480.webp" alt="Catalogues and Company Profiles" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Marketing</span>
+            <h3 class="product-title">Catalogues &amp; Profiles</h3>
+            <p class="product-desc">Saddle-stitched or perfect-bound booklets with laminated covers and crisp color spreads.</p>
+            <div class="product-meta">From 50 copies • 3–5 days</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#flyer" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-leaflets-480.avif 480w, /assets/opt/prod-leaflets-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-leaflets-480.webp 480w, /assets/opt/prod-leaflets-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-leaflets-480.webp" alt="Flyers and Brochures" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Marketing</span>
+            <h3 class="product-title">Flyers &amp; Brochures</h3>
+            <p class="product-desc">A5, A4, bi-fold, and tri-fold scored brochures tailored for campaigns and trade shows.</p>
+            <div class="product-meta">From 500 sheets • 2–3 days</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#paper-bag" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-packaging-480.avif 480w, /assets/opt/prod-packaging-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-packaging-480.webp 480w, /assets/opt/prod-packaging-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-packaging-480.webp" alt="Paper Bags and Boxes" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Packaging</span>
+            <h3 class="product-title">Paper Bags &amp; Boxes</h3>
+            <p class="product-desc">Ivory, Kraft, or rigid board packaging with ribbon handles and matching swing hang tags.</p>
+            <div class="product-meta">From 100 bags • Custom sizes</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#sticker" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-stickers-480.avif 480w, /assets/opt/prod-stickers-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-stickers-480.webp 480w, /assets/opt/prod-stickers-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-stickers-480.webp" alt="Stickers and Warranty Stamps" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Labels</span>
+            <h3 class="product-title">Stickers &amp; Warranty Seals</h3>
+            <p class="product-desc">Paper, waterproof vinyl, clear decals, and tamper-evident warranty stamps kiss-cut to shape.</p>
+            <div class="product-meta">Custom die-cut • Fast run</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#poster" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-posters-480.avif 480w, /assets/opt/prod-posters-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-posters-480.webp 480w, /assets/opt/prod-posters-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-posters-480.webp" alt="Large Format Posters" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Marketing</span>
+            <h3 class="product-title">Large-Format Posters</h3>
+            <p class="product-desc">A3, A2, and A1 prints on coated stock, synthetic PP film, or foamboard mounting.</p>
+            <div class="product-meta">A3 to B1 • Same/next day</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#standee" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-standee-480.avif 480w, /assets/opt/prod-standee-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-standee-480.webp 480w, /assets/opt/prod-standee-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-standee-480.webp" alt="Event Standees" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Events</span>
+            <h3 class="product-title">Event Standees</h3>
+            <p class="product-desc">X-banner and aluminum roll-up stands with anti-glare matte PP graphic prints.</p>
+            <div class="product-meta">60×160 &amp; 80×180cm</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+
+        <a href="/en/products.html#menu" class="product-card">
+          <div class="product-image-wrapper">
+            <picture>
+              <source type="image/avif" srcset="/assets/opt/prod-menu-voucher-480.avif 480w, /assets/opt/prod-menu-voucher-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <source type="image/webp" srcset="/assets/opt/prod-menu-voucher-480.webp 480w, /assets/opt/prod-menu-voucher-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+              <img src="/assets/opt/prod-menu-voucher-480.webp" alt="Menus and Vouchers" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Hospitality</span>
+            <h3 class="product-title">Menus &amp; Gift Vouchers</h3>
+            <p class="product-desc">Waterproof laminated or PVC menus alongside serialized vouchers and loyalty cards.</p>
+            <div class="product-meta">Waterproof • Wipe-clean</div>
+            <span class="shop-link">View details &rarr;</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="view-all-container">
+        <a href="/en/products.html" class="btn-navy">Browse All 20+ Product Types</a>
+        <a href="#quick-quote" class="btn-outline-navy">Ask About Paper Stocks</a>
+      </div>
+    </section>
+
+    <!-- Workflow Timeline -->
+    <section id="workflow" class="section-band">
+      <div class="section-padding">
+        <div class="section-header">
+          <p class="section-kicker">Transparent Production</p>
+          <h2 class="section-title">6-Step Order Workflow</h2>
+          <p class="section-lead">Clear milestones from preflight and proofing to finishing and final delivery.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-step-num">STEP 01</div>
+            <h3>Brief &amp; Specs</h3>
+            <p>Share dimensions, quantity, preferred paper weight, and your target delivery date.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-step-num">STEP 02</div>
+            <h3>30-Minute Quote</h3>
+            <p>Receive a transparent quote recommending the most cost-effective print method.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-step-num">STEP 03</div>
+            <h3>Preflight &amp; Proof</h3>
+            <p>Free CMYK, bleed, and resolution check plus layout tweaks or physical proof samples.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-step-num">STEP 04</div>
+            <h3>Offset / Digital Press</h3>
+            <p>Color-calibrated press run monitored continuously for consistent brand tones.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-step-num">STEP 05</div>
+            <h3>Bindery &amp; Finishing</h3>
+            <p>Precision trimming, matte/gloss lamination, hot foil, spot UV, die-cutting, and binding.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-step-num">STEP 06</div>
+            <h3>QC &amp; Delivery</h3>
+            <p>Moisture-safe packaging, door-to-door HCMC delivery, or nationwide courier dispatch.</p>
+          </article>
+        </div>
+
+        <div class="view-all-container">
+          <a href="/en/process.html" class="btn-outline-navy">View Print File Checklist &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sectors & Testimonials -->
+    <section id="trust" class="section-padding">
+      <div class="section-header">
+        <p class="section-kicker">Trusted Partner</p>
+        <h2 class="section-title">Serving Diverse Industries</h2>
+        <p class="section-lead">Supporting SMEs, hospitality groups, retail brands, and event organizers across Ho Chi Minh City.</p>
+      </div>
+
+      <div class="sector-grid">
+        <div class="sector-card">
+          <h3>Corporate &amp; Offices</h3>
+          <p>Business cards, letterheads, envelopes, folders, and company profiles.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Restaurants &amp; Cafés</h3>
+          <p>Waterproof menus, loyalty cards, promo vouchers, cup stickers, and takeaway bags.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Retail &amp; Consumer Brands</h3>
+          <p>Custom shopping bags, product boxes, swing tags, and moisture-resistant labels.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Events &amp; Education</h3>
+          <p>Standees, posters, invitations, certificates, and conference handbooks on tight deadlines.</p>
+        </div>
+      </div>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p class="testimonial-quote">“Son Thuy checked every page of our catalogue before printing and recommended a coated stock that looked premium within budget. Delivered right ahead of our expo.”</p>
+          <footer>
+            <div class="testimonial-author">Ms. Minh Thu</div>
+            <div class="testimonial-role">Marketing Lead — Industrial Equipment</div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p class="testimonial-quote">“Our waterproof menus and vouchers hold up great across branches, and their team is always responsive when we need same-day edits.”</p>
+          <footer>
+            <div class="testimonial-author">Mr. Hoang Nam</div>
+            <div class="testimonial-role">Café Chain Operations — District 3 &amp; 10</div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p class="testimonial-quote">“We reorder product labels and branded paper bags monthly. Color stays consistent across batches and VAT invoicing is always prompt.”</p>
+          <footer>
+            <div class="testimonial-author">Ms. Lan Phuong</div>
+            <div class="testimonial-role">Founder — Specialty Food &amp; Gifting</div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-paper">
+      <div class="section-padding">
+        <div class="section-header">
+          <p class="section-kicker">Quick Answers</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Can I place an order if I don't have print-ready artwork yet?</summary>
+            <div class="faq-answer">Yes. We offer free preflight checks and can design or typeset layouts from your copy and brand assets before going to press.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What are your minimum order quantities?</summary>
+            <div class="faq-answer">Digital runs (business cards, menus, labels, short-run flyers) start from just a few boxes or dozens of pieces. For offset runs (bags, catalogues, bulk flyers), we quote the most economical tier.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Which file formats and color profiles should I send?</summary>
+            <div class="faq-answer">CMYK PDF exported from Illustrator, CorelDraw, or InDesign at 300 DPI with 2–3mm bleed and outlined fonts works best. We can also help convert Canva or image files.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How fast is turnaround and delivery?</summary>
+            <div class="faq-answer">Express digital prints usually finish in 1–2 business days. Multi-step bound or packaging runs typically take 3–6 business days.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you issue official VAT invoices and ship outside HCMC?</summary>
+            <div class="faq-answer">Yes. We provide official VAT invoices for businesses, courier delivery within HCMC, and nationwide shipping.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Quote Form -->
+    <section id="quick-quote" class="section-padding">
+      <div class="section-header">
+        <p class="section-kicker">Direct Workshop Consultation</p>
+        <h2 class="section-title">Request a Quick Quote</h2>
+        <p class="section-lead">Tell us your product and estimated quantity — our print specialists will reply with stock recommendations and pricing.</p>
+      </div>
+
+      <div class="quote-layout">
+        <aside class="contact-panel">
+          <h3>Contact Our Print Shop</h3>
+          <p>Need rush printing or want to inspect paper swatches in person? Visit our District 10 office or message us on Zalo.</p>
+          <ul class="contact-detail-list">
+            <li>
+              <strong>Transaction Office</strong>
+              <a href="https://maps.google.com/?q=456/29G+Cao+Thang,+Phuong+12,+Quan+10,+TP.HCM" target="_blank" rel="noopener noreferrer">456/29G Cao Thang, Ward 12, District 10, Ho Chi Minh City</a>
+            </li>
+            <li>
+              <strong>Artwork &amp; Quote Email</strong>
+              <a href="mailto:anhquan@sonthuyprinting.com">anhquan@sonthuyprinting.com</a>
+            </li>
+            <li>
+              <strong>Hotlines</strong>
+              <div>
+                <a href="tel:+842839797991">028 3 97 97 991</a> &middot;
+                <a href="tel:+84903705339">0903 705 339</a> &middot;
+                <a href="tel:+84913924336">0913 924 336</a>
+              </div>
+            </li>
+            <li>
+              <strong>Hours</strong>
+              <span>Monday – Saturday: 08:00 – 18:00</span>
+            </li>
+          </ul>
+          <div class="contact-quick-btns">
+            <a href="https://zalo.me/0903705339" target="_blank" rel="noopener noreferrer" class="btn-primary btn-sm">Chat on Zalo</a>
+            <a href="tel:+84903705339" class="btn-secondary-light btn-sm">Call 0903 705 339</a>
+          </div>
+        </aside>
+
+        <div class="quote-form-card">
+          <h3>Project Details</h3>
+          <p class="quote-form-sub">Share your basic specs — paper stock and finishing advice is always included.</p>
+
+          <form data-quote-form novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="en-home-name">Name / Company *</label>
+                <input id="en-home-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Alex Nguyen - ABC Co.">
+                <span class="field-error" data-error-for="name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="en-home-phone">Phone / Zalo *</label>
+                <input id="en-home-phone" name="phone" type="tel" required autocomplete="tel" placeholder="e.g. 0903 705 339">
+                <span class="field-error" data-error-for="phone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="en-home-email">Email (optional)</label>
+                <input id="en-home-email" name="email" type="email" autocomplete="email" placeholder="you@company.com">
+                <span class="field-error" data-error-for="email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="en-home-product">Print Product *</label>
+                <select id="en-home-product" name="product" required>
+                  <option value="">-- Select a product --</option>
+                  <option value="Business Cards">Business Cards</option>
+                  <option value="Catalogue / Profile">Catalogue / Profile</option>
+                  <option value="Flyers / Brochures">Flyers / Brochures</option>
+                  <option value="Paper Bags / Boxes">Paper Bags / Boxes</option>
+                  <option value="Stickers / Labels">Stickers / Labels</option>
+                  <option value="Warranty Stamps / NCR Forms">Warranty Stamps / NCR Forms</option>
+                  <option value="Posters / Standees">Posters / Standees</option>
+                  <option value="Menus / Vouchers">Menus / Vouchers</option>
+                  <option value="Other Custom Print">Other Custom Print</option>
+                </select>
+                <span class="field-error" data-error-for="product" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field full">
+                <label for="en-home-quantity">Estimated Quantity &amp; Size</label>
+                <input id="en-home-quantity" name="quantity" type="text" placeholder="e.g. 1,000 A4 flyers on 150gsm Couche or 10 boxes matte cards">
+              </div>
+
+              <div class="form-field full">
+                <label for="en-home-message">Notes or Design File Link (Google Drive)</label>
+                <textarea id="en-home-message" name="message" rows="3" placeholder="Finishing requirements, target deadline, or link to your artwork..."></textarea>
+                <span class="field-error" data-error-for="message" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Request Quote</button>
+              <a href="/en/contact.html" class="btn-outline-navy btn-sm">Full Contact Page</a>
+            </div>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- @footer -->
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

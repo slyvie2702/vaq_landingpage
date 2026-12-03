@@ -1,10 +1,9 @@
-import './style.css';
-import { loadHeader } from './components/header.js';
-import { loadFooter } from './components/footer.js';
+import { initNav } from './components/nav.js';
 import { initCarousel } from './components/carousel.js';
+import { initQuoteForms } from './components/quote-form.js';
 
 document.addEventListener('DOMContentLoaded', () => {
-    loadHeader();
-    loadFooter();
-    initCarousel();
+  initNav();
+  initCarousel();
+  initQuoteForms();
 });

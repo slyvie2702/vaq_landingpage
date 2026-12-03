@@ -1,73 +1,338 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sản Phẩm - In Ấn Sơn Thủy</title>
-    <meta name="description" content="Danh mục tất cả các sản phẩm thiết kế và in ấn của Sơn Thủy.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh Mục Sản Phẩm In Ấn - In Ấn Sơn Thủy</title>
+  <meta name="description" content="Danh mục sản phẩm in ấn đầy đủ tại In Ấn Sơn Thủy: danh thiếp, bao thư, catalogue, tờ rơi, túi giấy, hộp cứng, decal nhãn mác, poster, standee, menu và voucher.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+  <!-- @head-seo -->
 </head>
 <body>
-    <div id="app-header"></div>
-    
-    <main>
-        <section class="section-padding" style="padding-top: 40px;">
-            <h1 class="section-title">Danh Mục Sản Phẩm</h1>
-            <p style="text-align: center; color: var(--text-gray); margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">Khám phá bộ sưu tập đầy đủ các ấn phẩm từ In Ấn Sơn Thủy. Chúng tôi cung cấp giải pháp trọn gói cho doanh nghiệp của bạn.</p>
-            
-            <div class="product-grid">
-                <a href="#" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_bizcards_1777191158775.png" alt="Danh thiếp" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Danh thiếp</h3>
-                        <p class="product-desc">Thiết kế chuyên nghiệp, in ấn sắc nét, để lại ấn tượng khó phai.</p>
-                        <span class="shop-link">Đặt hàng ngay &gt;</span>
-                    </div>
-                </a>
-                
-                <a href="#" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_leaflets_1777191141641.png" alt="Tờ rơi" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Tờ rơi & Tờ gấp</h3>
-                        <p class="product-desc">Giải pháp quảng cáo trực tiếp, ấn tượng và tiết kiệm chi phí.</p>
-                        <span class="shop-link">Đặt hàng ngay &gt;</span>
-                    </div>
-                </a>
-                
-                <a href="#" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_posters_1777191192339.png" alt="Áp phích" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Poster</h3>
-                        <p class="product-desc">Thu hút ánh nhìn từ xa với poster khổ lớn chất lượng cao.</p>
-                        <span class="shop-link">Đặt hàng ngay &gt;</span>
-                    </div>
-                </a>
-                
-                <a href="#" class="product-card">
-                    <div class="product-image-wrapper">
-                        <img src="/assets/printed_stickers_1777191174465.png" alt="Nhãn dán" class="product-image">
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Nhãn sản phẩm</h3>
-                        <p class="product-desc">Bền màu, bám dính tốt, nâng tầm giá trị thương hiệu của bạn.</p>
-                        <span class="shop-link">Đặt hàng ngay &gt;</span>
-                    </div>
-                </a>
+  <!-- @header -->
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Danh Mục Sản Phẩm In Ấn</h1>
+        <p>Đầy đủ giải pháp in offset và kỹ thuật số cho văn phòng, tiếp thị thương hiệu, bao bì đóng gói và ngành dịch vụ F&amp;B.</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="category-bar" aria-label="Chuyển nhanh tới nhóm sản phẩm">
+        <a href="#office" class="category-chip">Ấn phẩm Văn phòng</a>
+        <a href="#marketing" class="category-chip">Ấn phẩm Tiếp thị</a>
+        <a href="#packaging" class="category-chip">Bao bì &amp; Nhãn mác</a>
+        <a href="#hospitality" class="category-chip">Nhà hàng &amp; Khác</a>
+      </div>
+
+      <!-- Group 1: Office -->
+      <div id="office" class="catalog-group">
+        <div class="catalog-group-head">
+          <h2>1. Ấn phẩm Văn phòng</h2>
+          <p>Đồng bộ bộ nhận diện thương hiệu trong mọi giao dịch hàng ngày</p>
+        </div>
+        <div class="product-grid">
+          <article id="namecard" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-bizcards-480.avif 480w, /assets/opt/prod-bizcards-800.avif 800w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-bizcards-480.webp 480w, /assets/opt/prod-bizcards-800.webp 800w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-bizcards-480.webp" alt="Danh thiếp Namecard" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
             </div>
-            
-            <p style="text-align: center; margin-top: 40px; font-style: italic; color: var(--text-gray);">Đang cập nhật thêm hình ảnh sản phẩm...</p>
-        </section>
-    </main>
-    
-    <div id="app-footer"></div>
-    <script type="module" src="/src/main.js" defer></script>
+            <div class="product-info">
+              <span class="product-tag">Văn phòng</span>
+              <h3 class="product-title">Danh thiếp (Namecard)</h3>
+              <p class="product-desc">Giấy C300gsm, Fort, mỹ thuật. Tùy chọn cán mờ, ép kim vàng/bạc, dập nổi, bo góc.</p>
+              <a href="/contact.html?product=Danh+thi%E1%BA%BFp+(Namecard)#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="envelope" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-bizcards-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-bizcards-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-bizcards-480.webp" alt="Bao thư công ty" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Văn phòng</span>
+              <h3 class="product-title">Bao thư &amp; Giấy tiêu đề</h3>
+              <p class="product-desc">Bao thư nhỏ (12×22cm), trung (16×23cm), lớn A4 (25×35cm) và Letterhead giấy Fort 100–120gsm.</p>
+              <a href="/contact.html?product=S%E1%BA%A3n+ph%E1%BA%A9m+kh%C3%A1c#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="folder" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-catalogue-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-catalogue-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-catalogue-480.webp" alt="Bìa sơ mi kẹp hồ sơ" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Văn phòng</span>
+              <h3 class="product-title">Bìa Sơ Mi (Folder)</h3>
+              <p class="product-desc">Giấy Bristol/Couche 300gsm có tay gấp đựng namecard, cấn bế chuẩn kích thước tài liệu A4.</p>
+              <a href="/contact.html?product=Catalogue+%2F+Profile#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="notebook" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-catalogue-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-catalogue-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-catalogue-480.webp" alt="Giấy khen và sổ tay doanh nghiệp" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Văn phòng</span>
+              <h3 class="product-title">Giấy khen &amp; Sổ tay</h3>
+              <p class="product-desc">In giấy khen định danh biến đổi từng tên nhân sự, sổ tay lò xo hoặc bìa cứng làm quà tặng.</p>
+              <a href="/contact.html?product=S%E1%BA%A3n+ph%E1%BA%A9m+kh%C3%A1c#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+        </div>
+        <div id="letterhead"></div>
+        <div id="certificate"></div>
+      </div>
+
+      <!-- Group 2: Marketing -->
+      <div id="marketing" class="catalog-group">
+        <div class="catalog-group-head">
+          <h2>2. Ấn phẩm Tiếp thị &amp; Sự kiện</h2>
+          <p>Truyền tải thông điệp bán hàng rõ ràng, sắc nét tại điểm bán và hội chợ</p>
+        </div>
+        <div class="product-grid">
+          <article id="catalogue" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-catalogue-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-catalogue-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-catalogue-480.webp" alt="Catalogue và Profile" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Tiếp thị</span>
+              <h3 class="product-title">Catalogue &amp; Profile</h3>
+              <p class="product-desc">Thiết kế dàn trang và in sắc nét, đóng kim giữa hoặc keo gáy, ruột C150gsm – bìa C300gsm.</p>
+              <a href="/contact.html?product=Catalogue+%2F+Profile#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="flyer" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-leaflets-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-leaflets-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-leaflets-480.webp" alt="Tờ rơi và Brochure" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Tiếp thị</span>
+              <h3 class="product-title">Tờ rơi &amp; Brochure gấp</h3>
+              <p class="product-desc">Tờ rơi A5/A4 và Brochure cấn gấp 2, gấp 3 trên giấy C120–C200gsm, giao hàng nhanh.</p>
+              <a href="/contact.html?product=T%E1%BB%9D+r%C6%A1i+%2F+Brochure#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="poster" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-posters-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-posters-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-posters-480.webp" alt="Poster quảng cáo" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Tiếp thị</span>
+              <h3 class="product-title">Áp phích (Poster)</h3>
+              <p class="product-desc">Khổ A3, A2, A1, B1, chất liệu Couche hoặc PP keo dán tường sắc nét, bền màu.</p>
+              <a href="/contact.html?product=Poster+%2F+Standee#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="standee" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-standee-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-standee-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-standee-480.webp" alt="Standee trưng bày" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Sự kiện</span>
+              <h3 class="product-title">Standee chữ X &amp; Cuốn</h3>
+              <p class="product-desc">Trọn bộ khung nhôm/chữ X và bạt PP cán màng mờ chống chói, lắp đặt trong 1 phút.</p>
+              <a href="/contact.html?product=Poster+%2F+Standee#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+        </div>
+        <div id="brochure"></div>
+      </div>
+
+      <!-- Group 3: Packaging & Labels -->
+      <div id="packaging" class="catalog-group">
+        <div class="catalog-group-head">
+          <h2>3. Bao bì &amp; Nhãn mác sản phẩm</h2>
+          <p>Gia tăng giá trị trưng bày và bảo vệ nhận diện thương hiệu hàng hóa</p>
+        </div>
+        <div class="product-grid">
+          <article id="paper-bag" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-packaging-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-packaging-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-packaging-480.webp" alt="Túi giấy thương hiệu" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Bao bì</span>
+              <h3 class="product-title">Túi giấy &amp; Hộp giấy</h3>
+              <p class="product-desc">Túi Ivory, Kraft, Couche đục lỗ xỏ dây dù hoặc ruy-băng; hộp mềm &amp; hộp cứng nam châm.</p>
+              <a href="/contact.html?product=T%C3%BAi+gi%E1%BA%A5y+%2F+H%E1%BB%99p+gi%E1%BA%A5y#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="sticker" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-stickers-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-stickers-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-stickers-480.webp" alt="Nhãn dán Sticker Decal" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Nhãn mác</span>
+              <h3 class="product-title">Nhãn dán (Sticker / Decal)</h3>
+              <p class="product-desc">Decal giấy, decal nhựa sữa, decal trong, decal xi bạc chịu nhiệt, bế demi theo hình.</p>
+              <a href="/contact.html?product=Nh%C3%A3n+d%C3%A1n+(Sticker+%2F+Decal)#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="hangtag" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-packaging-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-packaging-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-packaging-480.webp" alt="Thẻ bài thẻ treo thời trang" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Nhãn mác</span>
+              <h3 class="product-title">Thẻ bài, Thẻ treo (Hangtag)</h3>
+              <p class="product-desc">Định lượng dày 350–400gsm hoặc bồi đôi, đục lỗ gắn dây treo cho thời trang và quà tặng.</p>
+              <a href="/contact.html?product=T%C3%BAi+gi%E1%BA%A5y+%2F+H%E1%BB%99p+gi%E1%BA%A5y#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="warranty-stamp" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-stickers-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-stickers-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-stickers-480.webp" alt="Tem bảo hành và biểu mẫu Carbonless" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Bảo hành</span>
+              <h3 class="product-title">Tem bảo hành &amp; Carbonless</h3>
+              <p class="product-desc">Tem vỡ chống bóc, tem hologram 7 màu và phiếu thu/chi, biên nhận 2–3 liên đóng số nhảy.</p>
+              <a href="/contact.html?product=Tem+b%E1%BA%A3o+h%C3%A0nh+%2F+Bi%E1%BB%83u+m%E1%BA%ABu#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+        </div>
+        <div id="box"></div>
+      </div>
+
+      <!-- Group 4: Hospitality & Custom -->
+      <div id="hospitality" class="catalog-group">
+        <div class="catalog-group-head">
+          <h2>4. Nhà hàng &amp; Ấn phẩm theo yêu cầu</h2>
+          <p>Giải pháp bền đẹp cho nhà hàng, café, spa và quà tặng doanh nghiệp cuối năm</p>
+        </div>
+        <div class="product-grid">
+          <article id="menu" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-menu-voucher-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-menu-voucher-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-menu-voucher-480.webp" alt="Menu nhà hàng chống nước" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Nhà hàng</span>
+              <h3 class="product-title">Menu nhà hàng chống nước</h3>
+              <p class="product-desc">Menu giấy nhựa xé không rách, ép plastic, đóng gáy ốc hoặc bìa cứng bồi da sang trọng.</p>
+              <a href="/contact.html?product=Menu+nh%C3%A0+h%C3%A0ng+%2F+Voucher#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="voucher" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-menu-voucher-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-menu-voucher-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-menu-voucher-480.webp" alt="Voucher và thẻ tích điểm" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Khuyến mãi</span>
+              <h3 class="product-title">Voucher &amp; Thẻ tích điểm</h3>
+              <p class="product-desc">In số seri hoặc mã QR biến đổi, cấn rãnh xé cuống, phù hợp spa, nhà hàng và bán lẻ.</p>
+              <a href="/contact.html?product=Menu+nh%C3%A0+h%C3%A0ng+%2F+Voucher#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="invitation" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-bizcards-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-bizcards-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-bizcards-480.webp" alt="Thiệp mời sự kiện" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Sự kiện</span>
+              <h3 class="product-title">Thiệp mời &amp; Thiệp chúc mừng</h3>
+              <p class="product-desc">In thiệp khai trương, hội nghị, thiệp Tết kèm bao thư đồng bộ và ép kim logo.</p>
+              <a href="/contact.html?product=S%E1%BA%A3n+ph%E1%BA%A9m+kh%C3%A1c#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+
+          <article id="calendar" class="product-card">
+            <div class="product-image-wrapper">
+              <picture>
+                <source type="image/avif" srcset="/assets/opt/prod-catalogue-480.avif 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <source type="image/webp" srcset="/assets/opt/prod-catalogue-480.webp 480w" sizes="(max-width: 600px) 100vw, 25vw">
+                <img src="/assets/opt/prod-catalogue-480.webp" alt="Lịch độc quyền và sách kỹ thuật" class="product-image" width="480" height="480" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-info">
+              <span class="product-tag">Độc quyền</span>
+              <h3 class="product-title">Lịch độc quyền &amp; Sách kỹ thuật</h3>
+              <p class="product-desc">Lịch để bàn chữ A, lịch treo tường lò xo, sách hướng dẫn sử dụng sản phẩm.</p>
+              <a href="/contact.html?product=S%E1%BA%A3n+ph%E1%BA%A9m+kh%C3%A1c#quote-form" class="shop-link">Yêu cầu báo giá &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="view-all-container">
+        <a href="/contact.html#quote-form" class="btn-primary">Cần quy cách riêng? Gửi yêu cầu báo giá</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- @footer -->
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

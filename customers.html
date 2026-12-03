@@ -1,28 +1,88 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khách Hàng - In Ấn Sơn Thủy</title>
-    <meta name="description" content="Danh sách khách hàng của Sơn Thủy.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khách Hàng &amp; Dự Án Tiêu Biểu - In Ấn Sơn Thủy</title>
+  <meta name="description" content="Các lĩnh vực khách hàng và phản hồi thực tế về dịch vụ thiết kế, in ấn tại In Ấn Sơn Thủy TP.HCM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+  <!-- @head-seo -->
 </head>
 <body>
-    <div id="app-header"></div>
-    
-    <main>
-        <section class="section-padding" style="padding-top: 40px; min-height: 50vh;">
-            <h1 class="section-title">Khách Hàng Của Chúng Tôi</h1>
-            <p style="text-align: center; color: var(--text-gray); margin-bottom: 40px;">Rất nhiều doanh nghiệp đã tin tưởng và đồng hành cùng Sơn Thủy trong suốt thời gian qua.</p>
-            <div style="text-align: center; padding: 40px; background: var(--bg-light); border-radius: var(--border-radius-box);">
-                <p>Nội dung đang được cập nhật...</p>
-            </div>
-        </section>
-    </main>
-    
-    <div id="app-footer"></div>
-    <script type="module" src="/src/main.js" defer></script>
+  <!-- @header -->
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Khách Hàng &amp; Lĩnh Vực Phục Vụ</h1>
+        <p>Đồng hành cùng doanh nghiệp vừa và nhỏ, chuỗi nhà hàng F&amp;B, thương hiệu bán lẻ và đơn vị sự kiện tại TP.HCM.</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="section-header">
+        <p class="section-kicker">Nhóm khách hàng chính</p>
+        <h2 class="section-title">Giải pháp may đo cho từng ngành hàng</h2>
+      </div>
+
+      <div class="sector-grid">
+        <div class="sector-card">
+          <h3>Doanh nghiệp &amp; Công sở</h3>
+          <p>Đồng bộ bộ ấn phẩm văn phòng: danh thiếp, bao thư, bìa hồ sơ, catalogue và hợp đồng biểu mẫu.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Nhà hàng &amp; Chuỗi Café</h3>
+          <p>Menu chống thấm, thẻ tích điểm, voucher giảm giá, tem dán ly và túi giấy giao hàng.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Bán lẻ &amp; Thương hiệu riêng</h3>
+          <p>Hộp giấy, túi xách giấy, hangtag và nhãn decal chuẩn màu, chống bong tróc trong môi trường ẩm.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Sự kiện &amp; Giáo dục</h3>
+          <p>Poster, standee, thiệp mời, tài liệu hội thảo và giấy khen in gấp đúng lịch khai mạc.</p>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-top: 24px;">
+        <p class="section-kicker">Đánh giá thực tế</p>
+        <h2 class="section-title">Khách hàng nói gì về Sơn Thủy</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p class="testimonial-quote">“Sơn Thủy xử lý file catalogue rất kỹ, tư vấn loại giấy vừa túi tiền mà lên màu vẫn sang. Giao hàng đúng hẹn trước ngày triển lãm của công ty.”</p>
+          <footer>
+            <div class="testimonial-author">Chị Minh Thư</div>
+            <div class="testimonial-role">Trưởng phòng Marketing — Thiết bị công nghiệp</div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p class="testimonial-quote">“Menu nhựa chống nước và voucher in tại đây dùng rất bền, nhân viên hỗ trợ chỉnh sửa gấp trong ngày mà vẫn vui vẻ, nhiệt tình.”</p>
+          <footer>
+            <div class="testimonial-author">Anh Hoàng Nam</div>
+            <div class="testimonial-role">Quản lý chuỗi Café — Quận 3 &amp; Quận 10</div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p class="testimonial-quote">“Đặt tem nhãn và túi giấy định kỳ mỗi tháng. Màu sắc ổn định giữa các đợt in, xuất hóa đơn VAT đầy đủ và nhanh gọn.”</p>
+          <footer>
+            <div class="testimonial-author">Chị Lan Phương</div>
+            <div class="testimonial-role">Chủ thương hiệu Thực phẩm &amp; Quà tặng</div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="view-all-container">
+        <a href="/contact.html#quote-form" class="btn-primary">Nhận tư vấn &amp; xem mẫu giấy thực tế</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- @footer -->
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

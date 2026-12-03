@@ -1,70 +1,105 @@
 export function initCarousel() {
-    const slides = document.querySelectorAll('.carousel-slide');
-    if (!slides.length) return;
+  const hero = document.querySelector('.hero');
+  const slides = document.querySelectorAll('.carousel-slide');
+  if (!hero || !slides.length) return;
 
-    const dots = document.querySelectorAll('.dot');
-    const prevBtn = document.querySelector('.carousel-btn.prev');
-    const nextBtn = document.querySelector('.carousel-btn.next');
-    let currentSlide = 0;
-    let slideInterval;
-    let isTransitioning = false;
+  const dots = document.querySelectorAll('.carousel-indicators .dot');
+  const prevBtn = document.querySelector('.carousel-btn.prev');
+  const nextBtn = document.querySelector('.carousel-btn.next');
+  const pauseBtn = document.querySelector('.carousel-pause');
 
-    function goToSlide(index) {
-        if (isTransitioning) return;
-        isTransitioning = true;
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isEn = document.documentElement.lang === 'en';
 
-        slides[currentSlide].classList.remove('active');
-        if(dots.length) dots[currentSlide].classList.remove('active');
+  let currentSlide = 0;
+  let slideInterval = null;
+  let userPaused = prefersReducedMotion;
 
-        currentSlide = (index + slides.length) % slides.length;
-
-        slides[currentSlide].classList.add('active');
-        if(dots.length) dots[currentSlide].classList.add('active');
-
-        setTimeout(() => {
-            isTransitioning = false;
-        }, 1000);
+  function goToSlide(index) {
+    slides[currentSlide].classList.remove('active');
+    slides[currentSlide].setAttribute('aria-hidden', 'true');
+    if (dots[currentSlide]) {
+      dots[currentSlide].classList.remove('active');
+      dots[currentSlide].setAttribute('aria-pressed', 'false');
     }
 
-    function nextSlide() {
-        goToSlide(currentSlide + 1);
-    }
+    currentSlide = (index + slides.length) % slides.length;
 
-    function prevSlide() {
-        goToSlide(currentSlide - 1);
+    slides[currentSlide].classList.add('active');
+    slides[currentSlide].setAttribute('aria-hidden', 'false');
+    if (dots[currentSlide]) {
+      dots[currentSlide].classList.add('active');
+      dots[currentSlide].setAttribute('aria-pressed', 'true');
     }
+  }
 
-    function startSlideShow() {
-        slideInterval = setInterval(nextSlide, 4000);
+  function stopAutoPlay() {
+    if (slideInterval) {
+      clearInterval(slideInterval);
+      slideInterval = null;
     }
+  }
 
-    function stopSlideShow() {
-        clearInterval(slideInterval);
+  function startAutoPlay() {
+    stopAutoPlay();
+    if (userPaused) return;
+    slideInterval = setInterval(() => {
+      goToSlide(currentSlide + 1);
+    }, 5500);
+  }
+
+  function updatePauseButton() {
+    if (!pauseBtn) return;
+    pauseBtn.setAttribute('aria-pressed', String(userPaused));
+    if (isEn) {
+      pauseBtn.textContent = userPaused ? 'Play' : 'Pause';
+    } else {
+      pauseBtn.textContent = userPaused ? 'Phát' : 'Tạm dừng';
     }
+  }
 
-    if (prevBtn) {
-        prevBtn.addEventListener('click', () => {
-            prevSlide();
-            stopSlideShow();
-            startSlideShow();
-        }, { passive: true });
-    }
-
-    if (nextBtn) {
-        nextBtn.addEventListener('click', () => {
-            nextSlide();
-            stopSlideShow();
-            startSlideShow();
-        }, { passive: true });
-    }
-
-    dots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-            goToSlide(index);
-            stopSlideShow();
-            startSlideShow();
-        }, { passive: true });
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+      goToSlide(currentSlide - 1);
+      startAutoPlay();
     });
+  }
 
-    startSlideShow();
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      goToSlide(currentSlide + 1);
+      startAutoPlay();
+    });
+  }
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      goToSlide(index);
+      startAutoPlay();
+    });
+  });
+
+  if (pauseBtn) {
+    updatePauseButton();
+    pauseBtn.addEventListener('click', () => {
+      userPaused = !userPaused;
+      updatePauseButton();
+      if (userPaused) {
+        stopAutoPlay();
+      } else {
+        startAutoPlay();
+      }
+    });
+  }
+
+  hero.addEventListener('mouseenter', stopAutoPlay);
+  hero.addEventListener('mouseleave', startAutoPlay);
+  hero.addEventListener('focusin', stopAutoPlay);
+  hero.addEventListener('focusout', (e) => {
+    if (!hero.contains(e.relatedTarget)) {
+      startAutoPlay();
+    }
+  });
+
+  startAutoPlay();
 }
